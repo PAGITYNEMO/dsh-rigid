@@ -1,0 +1,7 @@
+{
+  "points": { "A": [0, 0, 0], "B": [1, 0, 0], "C": [0, 1, 0], "D": [0, 0, 1] },
+  "fixed": ["A", "B", "C"],
+  "constraints": [
+    { "id": "body", "type": "rigid", "points": ["A", "B", "C", "D"] }
+  ]
+}

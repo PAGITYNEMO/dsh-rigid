@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Constraint-rank kernel (first-order)",
+    "description": "First-order 3D constraint/Jacobian kernel: analytic rank, DOF, infinitesimal modes, self-stress with structural zero-row accounting, analytic-Jacobian solve, numerical candidate conflict core (not a proof)."
+  }
+}

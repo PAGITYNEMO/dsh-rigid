@@ -1,0 +1,9 @@
+{
+  "points": { "A": [0, 0, 0], "B": [1, 0, 0], "C": [0, 1, 0], "D": [0, 0, 1] },
+  "constraints": [
+    { "id": "c1", "type": "distance", "a": "A", "b": "B", "value": 2 },
+    { "id": "c2", "type": "distance", "a": "B", "b": "C", "value": 2 },
+    { "id": "c3", "type": "distance", "a": "A", "b": "C", "value": 5 },
+    { "id": "c4", "type": "distance", "a": "C", "b": "D", "value": 1 }
+  ]
+}

@@ -1,0 +1,5 @@
+# dsh-rigid: 3D constraint/rigidity kernel door.
+
+- insert:
+    - id: dsh-rigid
+      name: '@local/dsh-rigid'

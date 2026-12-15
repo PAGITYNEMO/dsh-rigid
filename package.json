@@ -1,0 +1,45 @@
+{
+  "name": "@local/dsh-rigid",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "First-order 3D constraint/Jacobian kernel: analytic rank, DOF, infinitesimal modes, honest self-stress accounting, analytic-Jacobian solve, numerical candidate conflict core (not a proof).",
+  "license": "MIT",
+  "author": "PAGITYNEMO",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PAGITYNEMO/dsh-rigid.git"
+  },
+  "homepage": "https://github.com/PAGITYNEMO/dsh-rigid#readme",
+  "bugs": {
+    "url": "https://github.com/PAGITYNEMO/dsh-rigid/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "rigid_core.py",
+    "worker.py",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "requirements.txt"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/rigid.test.mjs"
+  }
+}

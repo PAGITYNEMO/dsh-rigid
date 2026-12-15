@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "约束秩核（一阶）",
+    "description": "一阶 3D 约束/Jacobian 核：解析 rank、DOF、无穷小模态、自应力（区分结构零行）、解析 Jacobian 求解、数值候选冲突核（非证明）。"
+  }
+}
